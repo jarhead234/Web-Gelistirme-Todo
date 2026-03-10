@@ -46,5 +46,6 @@ Yerel olarak projeyi çalıştırmak için:
   - Netlify hesabınızda **Deploy manually → Drag & drop** ile zip dosyasını yükleyin.  
   - Oluşan URL’yi ödev teslim formuna ekleyin.
 
-Bu README, projenin ödev yönergesindeki maddeleri nasıl karşıladığını açıklamak için hazırlanmıştır.
+
+
 
